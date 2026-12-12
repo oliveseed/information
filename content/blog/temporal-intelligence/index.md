@@ -12,7 +12,7 @@ In text-based assistant conversations, this weakness doesn’t really matter exc
 
 A simple test can reveal the lack of temporal awareness in today’s spoken dialogue models when compared to human performance. Here's an instruction you can try with ChatGPT Voice Mode, Grok, or whichever other voice assistants:
 ```
-Say “ready, set, go!” and silently wait 10 seconds, and then say “time’s up” 
+Say “ready, set, go!” and wait silently for 10 seconds, and then say “time’s up” 
 ```
 
 The goal is to mentally count to ten without using a timer. This is easy for humans, but when the same instruction is given to a spoken dialogue model, one of these two outcomes occurs:
